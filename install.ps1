@@ -28,6 +28,9 @@ winget install fzf
 Write-Host -ForegroundColor Blue "install Windows Terminal"
 winget install --id Microsoft.WindowsTerminal -e
 
+Write-Host -ForegroundColor Blue "install herdr"
+powershell -ExecutionPolicy Bypass -c "irm https://herdr.dev/install.ps1 | iex"
+
 Write-Host -ForegroundColor Blue "install Windows less"
 winget install jftuga.less
 
